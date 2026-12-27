@@ -8,7 +8,7 @@ import (
 	"fmt"
 	"os"
 
-	omnichannel "github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/go"
+	omnichannel "github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/sdk/go"
 )
 
 func main() {

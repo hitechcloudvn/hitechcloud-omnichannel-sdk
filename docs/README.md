@@ -39,5 +39,5 @@ Official multi-language SDK for the [HiTechCloud Omnichannel API](https://develo
 | Node.js / TypeScript | `@hitechcloudvn/omnichannel-sdk` (npm) |
 | Python | `hitechcloud-omnichannel` (PyPI) |
 | PHP | `hitechcloudvn/omnichannel-sdk` (Composer) |
-| Go | `github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/go` |
+| Go | `github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/sdk/go` |
 | Java | `vn.hitechcloud:omnichannel-sdk` (Maven) |
