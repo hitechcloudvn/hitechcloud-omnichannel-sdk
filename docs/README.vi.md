@@ -39,5 +39,5 @@ SDK đa ngôn ngữ chính thức cho [HiTechCloud Omnichannel API](https://deve
 | Node.js / TypeScript | `@hitechcloudvn/omnichannel-sdk` (npm) |
 | Python | `hitechcloud-omnichannel` (PyPI) |
 | PHP | `hitechcloudvn/omnichannel-sdk` (Composer) |
-| Go | `github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/go` |
+| Go | `github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/sdk/go` |
 | Java | `vn.hitechcloud:omnichannel-sdk` (Maven) |

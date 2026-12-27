@@ -30,7 +30,7 @@ Thay vì tích hợp riêng lẻ Graph API của Facebook, Zalo OA API, TikTok B
 | Node.js / TypeScript | `@hitechcloudvn/omnichannel-sdk` (npm) | [`sdk/nodejs`](sdk/nodejs) |
 | Python | `hitechcloud-omnichannel` (PyPI) | [`sdk/python`](sdk/python) |
 | PHP | `hitechcloudvn/omnichannel-sdk` (Composer) | [`sdk/php`](sdk/php) |
-| Go | `github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/go` | [`sdk/go`](sdk/go) |
+| Go | `github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/sdk/go` | [`sdk/go`](sdk/go) |
 | Java | `vn.hitechcloud:omnichannel-sdk` (Maven) | [`sdk/java`](sdk/java) |
 
 ## Nhóm tài nguyên

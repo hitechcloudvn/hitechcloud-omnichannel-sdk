@@ -34,7 +34,7 @@ composer require hitechcloudvn/omnichannel-sdk
 
 ### Go
 ```bash
-go get github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/go
+go get github.com/hitechcloudvn/hitechcloud-omnichannel-sdk/sdk/go
 ```
 
 ### Java (Maven)
